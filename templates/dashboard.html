@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="dashboard">
+  <h2>Welcome, {{ username }} 👋</h2>
+
+  <div class="user-info">
+    <p><b>Class:</b> {{ user_data[0] }}</p>
+    <p><b>Section:</b> {{ user_data[1] }}</p>
+    <p><b>Year:</b> {{ user_data[2] }}</p>
+    <p><b>Phone:</b> {{ user_data[3] }}</p>
+  </div>
+
+  <div class="dashboard-buttons">
+    <a href="{{ url_for('punch') }}" class="btn">Punch In / Out ⏱️</a>
+    <a href="{{ url_for('attendance') }}" class="btn">View Attendance 📋</a>
+    <a href="{{ url_for('reports') }}" class="btn">Reports 📊</a>
+  </div>
+</section>
+{% endblock %}

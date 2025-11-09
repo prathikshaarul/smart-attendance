@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+  <h2>Attendance Summary</h2>
+  <table>
+    <tr><th>Username</th><th>Punch In</th><th>Punch Out</th></tr>
+    {% for row in summary %}
+    <tr>
+      <td>{{ row[0] }}</td>
+      <td>{{ row[1] }}</td>
+      <td>{{ row[2] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}
